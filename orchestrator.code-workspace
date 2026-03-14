@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "workdir"
+    },
+    {
+      "path": "OpenManus"
+    }
+  ],
+  "settings": {
+    "workbench.editor.restoreViewState": false,
+    "workbench.editor.enablePreview": false,
+    "chat.editor.clearHistoryOnClose": true,
+    "liveserver.settings.donotShowInfoMsg": true,
+    "simpleBrowser.focusOnOpen": false,
+    "workbench.editor.autoSave": "afterDelay",
+    "workbench.editor.autoSaveDelay": 500
+  }
+}

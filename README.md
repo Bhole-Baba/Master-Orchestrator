@@ -29,6 +29,52 @@ We're also excited to introduce [OpenManus-RL](https://github.com/OpenManus/Open
 
 ## Installation
 
+## Master-Orchestrator Portable Deployment
+
+This repository now includes a reproducible setup so the same VS Code/user workflow can be moved to a new PC with minimal steps.
+
+### 1. Clone and bootstrap
+
+```bash
+git clone https://github.com/<your-user-or-org>/Master-Orchestrator.git
+cd Master-Orchestrator
+bash scripts/bootstrap.sh
+```
+
+### 2. Run locally
+
+```bash
+bash scripts/run_orchestrator.sh
+```
+
+### 3. Run from VS Code (same setup)
+
+Open `orchestrator.code-workspace`, then use:
+
+- `Tasks: Run Task` -> `bootstrap: setup environment`
+- `Tasks: Run Task` -> `run: orchestrator`
+- Or debug using `.vscode/launch.json`
+
+### 4. Publish to GitHub cloud as `Master-Orchestrator`
+
+Create an empty GitHub repo named `Master-Orchestrator`, then run:
+
+```bash
+bash scripts/github_publish.sh <github-username-or-org>
+```
+
+This updates/creates `origin` and pushes `main`.
+
+### 5. Optional devcontainer workflow
+
+If using VS Code dev containers, open the project in container and it will run:
+
+```bash
+bash scripts/bootstrap.sh
+```
+
+automatically via `.devcontainer/devcontainer.json`.
+
 We provide two installation methods. Method 2 (using uv) is recommended for faster installation and better dependency management.
 
 ### Method 1: Using conda

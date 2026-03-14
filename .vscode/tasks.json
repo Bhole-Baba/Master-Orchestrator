@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "bootstrap: setup environment",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "scripts/bootstrap.sh"
+            ],
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "run: orchestrator",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "scripts/run_orchestrator.sh"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "run: mcp",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "-lc",
+                "source .venv/bin/activate && python run_mcp.py"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "run: flow",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "-lc",
+                "source .venv/bin/activate && python run_flow.py"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

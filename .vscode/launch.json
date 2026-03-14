@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: main.py",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "bootstrap: setup environment"
+        },
+        {
+            "name": "Python: run_mcp.py",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_mcp.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "bootstrap: setup environment"
+        },
+        {
+            "name": "Python: run_flow.py",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_flow.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "bootstrap: setup environment"
+        }
+    ]
+}
